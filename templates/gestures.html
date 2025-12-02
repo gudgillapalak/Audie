@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gesture Detection</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+        .video-box {
+            border: 4px solid #00ff88;
+            border-radius: 12px;
+            overflow: hidden;
+            width: 640px;
+            height: 480px;
+        }
+        .video-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .prediction-box {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: 3px solid #00ff88;
+            border-radius: 12px;
+            padding: 30px 50px;
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        .prediction-box h1 {
+            font-size: 4.5em;
+            color: #00ff88;
+            margin: 10px 0;
+        }
+        .prediction-box p {
+            color: #aaa;
+        }
+        .prediction-box small {
+            font-size: 0.9em;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="video-box">
+            <!-- Show live camera feed for gesture recognition -->
+            <img src="{{ url_for('gesture_feed') }}" alt="Gesture Camera Feed">
+        </div>
+        <div class="prediction-box">
+            <p>Detected Gesture:</p>
+            <h1 id="label">—</h1>
+            <p id="confidence">Confidence: 0%</p>
+            <small id="time">Waiting for detection...</small>
+        </div>
+    </div>
+
+    <script>
+        async function fetchPrediction() {
+            try {
+                const res = await fetch('/prediction');
+                const data = await res.json();
+                document.getElementById('label').textContent = data.label || '—';
+                if (data.confidence !== undefined)
+                    document.getElementById('confidence').textContent =
+                        "Confidence: " + (data.confidence * 100).toFixed(1) + "%";
+                document.getElementById('time').textContent = "Last updated: " + (data.time || '');
+            } catch (err) {
+                console.error('Error fetching prediction:', err);
+            }
+        }
+
+        setInterval(fetchPrediction, 500);
+    </script>
+</body>
+</html>

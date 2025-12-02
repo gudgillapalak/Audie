@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ASL Text to Video</title>
+  <style>
+    /* 🌌 Base Styles */
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #1a1a1a, #0a0a0a);
+      color: #fff;
+      font-family: "Poppins", Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 60px 20px;
+      overflow-x: hidden;
+    }
+
+    /* ✨ Title */
+    h1 {
+      font-size: 2.5em;
+      background: linear-gradient(90deg, #00ff88, #00e0ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 25px rgba(0, 255, 136, 0.5);
+      letter-spacing: 1px;
+      margin-bottom: 30px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    /* 🧭 Input Container */
+    .input-box {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    input[type="text"] {
+      padding: 12px 18px;
+      width: 400px;
+      border: 2px solid #00ff88;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      font-size: 1.1em;
+      outline: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 8px rgba(0, 255, 136, 0.2);
+    }
+
+    input[type="text"]:focus {
+      border-color: #00e0ff;
+      box-shadow: 0 0 12px rgba(0, 224, 255, 0.5);
+    }
+
+    /* 🧩 Buttons */
+    .btn-group {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      background: linear-gradient(90deg, #00ff88, #00e0ff);
+      color: #0a0a0a;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 1.1em;
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      box-shadow: 0 0 15px rgba(0, 255, 136, 0.4);
+    }
+
+    button:hover {
+      background: linear-gradient(90deg, #00e0ff, #00ff88);
+      transform: translateY(-2px);
+      box-shadow: 0 0 25px rgba(0, 255, 200, 0.7);
+    }
+
+    /* 🎥 Video Player */
+    video {
+      margin-top: 50px;
+      width: 640px;
+      height: 480px;
+      border: 3px solid #00ff88;
+      border-radius: 15px;
+      background: #000;
+      box-shadow: 0 0 25px rgba(0, 255, 136, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    video:hover {
+      box-shadow: 0 0 35px rgba(0, 255, 200, 0.6);
+    }
+
+    /* 🗣 Status Message */
+    p {
+      color: #aaa;
+      margin-top: 20px;
+      font-size: 1.1em;
+      min-height: 24px;
+      text-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+    }
+
+    /* ✨ Floating Animation */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+      100% { transform: translateY(0px); }
+    }
+
+    /* 📱 Responsive */
+    @media (max-width: 700px) {
+      video {
+        width: 90%;
+        height: auto;
+      }
+      input[type="text"] {
+        width: 90%;
+      }
+      h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>ASL Text-to-Video Player</h1>
+
+  <div class="input-box">
+    <input type="text" id="sentenceInput" placeholder="Type a sentence...">
+    <div class="btn-group">
+      <button onclick="playVideo()">Generate</button>
+      <button onclick="speakToVideo()">🎤 Speak</button>
+    </div>
+  </div>
+
+  <p id="status"></p>
+  <video id="aslVideo" controls></video>
+
+  <script>
+    // 🟢 TEXT INPUT: Generate video sequence
+    async function playVideo() {
+      const input = document.getElementById('sentenceInput').value.trim();
+      const status = document.getElementById('status');
+      const video = document.getElementById('aslVideo');
+
+      status.textContent = "Processing...";
+      video.src = "";
+
+      try {
+        const res = await fetch('/generate_video', {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ sentence: input })
+        });
+
+        const data = await res.json();
+
+        if (!res.ok) {
+          status.textContent = "⚠ " + (data.error || "Failed to generate video.");
+          return;
+        }
+
+        const videos = data.videos;
+        if (!videos || videos.length === 0) {
+          status.textContent = "⚠ No videos found.";
+          return;
+        }
+
+        status.textContent = "✅ Video(s) generated successfully!";
+        playVideoSequence(videos);
+
+      } catch (err) {
+        status.textContent = "❌ Error connecting to server.";
+        console.error(err);
+      }
+    }
+
+    // 🟢 Play multiple videos sequentially
+    function playVideoSequence(videos) {
+      const video = document.getElementById('aslVideo');
+      let currentIndex = 0;
+
+      const playNext = () => {
+        if (currentIndex < videos.length) {
+          video.src = videos[currentIndex];
+          video.load();
+          video.play();
+          currentIndex++;
+        }
+      };
+
+      video.onended = playNext;
+      playNext();
+    }
+
+    // 🎤 SPEECH INPUT
+    async function speakToVideo() {
+      const status = document.getElementById('status');
+      const input = document.getElementById('sentenceInput');
+      const video = document.getElementById('aslVideo');
+
+      status.textContent = "🎤 Listening... please speak clearly.";
+      video.src = "";
+
+      try {
+        const res = await fetch('/speech_to_video');
+        const data = await res.json();
+
+        if (!res.ok) {
+          status.textContent = "⚠ " + (data.error || "Speech recognition failed.");
+          return;
+        }
+
+        input.value = data.text || "";
+        if (!data.videos || data.videos.length === 0) {
+          status.textContent = "⚠ No videos found for recognized words.";
+          return;
+        }
+
+        status.textContent = "✅ Recognized: " + data.text;
+        playVideoSequence(data.videos);
+
+      } catch (err) {
+        status.textContent = "❌ Error during speech processing.";
+        console.error(err);
+      }
+    }
+  </script>
+</body>
+</html>

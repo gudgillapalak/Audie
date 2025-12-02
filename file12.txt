@@ -1,0 +1,995 @@
+A chemical reaction occurred.	CHEMICAL REACTION HAPPEN.
+A contract is a legal agreement.	CONTRACT LEGAL AGREEMENT.
+A hurricane is coming.	HURRICANE COMING.
+A man was feeding the pigeons.	MAN FEED PIGEON.
+A new skyscraper is under construction.	NEW SKYSCRAPER CONSTRUCTION.
+A new species was discovered.	NEW SPECIES DISCOVERED.
+A river flows through the valley.	RIVER FLOW THROUGH VALLEY.
+A woman asked me for directions.	WOMAN ASK-me FOR DIRECTIONS.
+After you.	YOU-FIRST.
+Although it was raining, we went for a walk.	RAIN BUT WE-plural GO WALK.
+Are you allergic to nuts?	NUTS YOU ALLERGIC?
+Are you busy right now.	NOW YOU BUSY
+Are you feeling better?	YOU FEEL BETTER?
+Are you feeling nervous?	YOU FEEL NERVOUS?
+Are you finished with your homework?	YOUR HOMEWORK YOU FINISH?
+Are you hungry.	YOU HUNGRY
+Are you learning ASL?	A-S-L YOU LEARN?
+Are you okay?	YOU OKAY?
+Are you ready to order?	YOU READY ORDER?
+Are you ready?	YOU READY?
+Are you tired.	YOU TIRED
+As soon as I arrived, it started to rain.	ME ARRIVE, RAIN START.
+Atoms are the basic building blocks of matter.	ATOM BASIC BUILDING-BLOCK MATTER.
+Be careful.	BE-CAREFUL.
+Be quiet.	BE QUIET.
+Beauty is in the eye of the beholder.	BEAUTY SUBJECTIVE.
+Birds were singing in the morning.	MORNING, BIRD SING.
+Call an ambulance quickly!	AMBULANCE CALL QUICK!
+Can I have a glass of water?	WATER ME HAVE GLASS CAN?
+Can I have some water.	WATER ME CAN HAVE
+Can I have the menu, please?	MENU ME HAVE PLEASE?
+Can I have water?	WATER ME HAVE CAN?
+Can I pay by card?	PAY CREDIT-CARD CAN?
+Can we have the check, please?	CHECK PLEASE?
+Can you drive?	YOU DRIVE CAN?
+Can you hear me?	YOU HEAR ME?
+Can you help me with this?	THIS, CAN YOU HELP-me?
+Can you help me.	CAN YOU HELP ME
+Can you help me?	YOU HELP-me CAN?
+Can you pass me the remote control?	REMOTE-CONTROL CAN YOU PASS-me?
+Can you please sign slower?	SIGN SLOW PLEASE?
+Can you repeat that?	AGAIN SIGN PLEASE?
+Can you speak more slowly?	CAN YOU TALK SLOW?
+Can you spell that for me.	THAT FINGERSPELL PLEASE.
+Can you write it down?	WRITE DOWN PLEASE?
+Change is the only constant.	CHANGE ONLY CONSTANT.
+Citizens have rights and responsibilities.	CITIZEN HAVE RIGHT RESPONSIBILITY.
+Close the window.	WINDOW CLOSE.
+Come here for a minute.	COME-HERE ONE MINUTE.
+Congratulations on your new job.	YOUR NEW #JOB, CONGRATULATIONS.
+Congratulations.	CONGRATS.
+Conservation of water is important.	WATER CONSERVATION IMPORTANT.
+Could you pass the salt?	SALT, CAN YOU PASS-me?
+Could you please repeat that?	CAN YOU REPEAT PLEASE?
+Courage is facing your fear.	COURAGE MEAN FACE YOUR FEAR.
+Cultural traditions are important to share.	CULTURE TRADITION IMPORTANT SHARE.
+DNA contains genetic information.	D-N-A HAVE GENETIC INFORMATION.
+Despite the bad weather, the game continued.	WEATHER BAD BUT GAME CONTINUE.
+Did you call your mom?	YOUR MOM YOU CALL FINISH?
+Did you get my email?	MY E-M-A-I-L YOU GET?
+Did you lock the front door?	FRONT DOOR YOU LOCK?
+Did you sleep well?	YOU SLEEP GOOD?
+Do not enter this room.	THIS ROOM, DON'T-ENTER.
+Do you agree?	YOU AGREE?
+Do you have a fever?	FEVER YOU HAVE?
+Do you have a pet?	PET YOU HAVE?
+Do you have any dessert?	DESSERT YOU HAVE ANY?
+Do you have children.	YOU HAVE CHILDREN
+Do you have my keys?	MY KEYS YOU HAVE?
+Do you have this in a smaller size?	THIS, HAVE SMALLER SIZE YOU?
+Do you like sports?	SPORTS YOU LIKE?
+Do you like to dance.	YOU LIKE DANCE
+Do you like to play sports?	SPORTS YOU LIKE PLAY?
+Do you speak English?	YOU SPEAK ENGLISH?
+Do you understand.	YOU UNDERSTAND
+Do you want to go camping?	CAMPING YOU WANT GO?
+Do you want to go first?	YOU WANT GO FIRST?
+Do you want to play a board game?	BOARD GAME YOU WANT PLAY?
+Do you want to play a game.	YOU WANT PLAY GAME
+Do you want to play basketball?	BASKETBALL YOU WANT PLAY?
+Don't be late.	DONT BE LATE.
+Don't forget.	DONT FORGET.
+Don't touch that.	THAT DONT TOUCH.
+Don't touch that.	THAT, DON'T-TOUCH.
+Don't worry about it.	DON'T-WORRY.
+Don't worry.	DONT WORRY.
+Enjoy your meal!	ENJOY YOUR MEAL.
+Everyone should vote in an election.	ELECTION, EVERYONE SHOULD VOTE.
+Excuse me, I have a question.	EXCUSE-ME ME HAVE QUESTION.
+Excuse me, can I get past?	EXCUSE-ME, CAN ME PASS?
+Exercise is good for your health.	EXERCISE GOOD FOR YOUR HEALTH.
+Failure is an opportunity to learn.	FAILURE OPPORTUNITY LEARN.
+Follow me, please.	FOLLOW-me PLEASE.
+Follow me.	FOLLOW ME.
+Fossils teach us about the past.	FOSSIL TEACH US ABOUT PAST.
+Freedom is not free.	FREEDOM NOT FREE.
+Freedom of speech is a basic right.	FREEDOM SPEECH BASIC RIGHT.
+Get well soon!	GET-WELL SOON!
+Give me the book.	BOOK GIVE ME.
+Give this to your mother.	GIVE THIS YOUR MOTHER.
+Good luck.	GOOD LUCK.
+Good morning.	GOOD MORNING.
+Gravity pulls objects downward.	GRAVITY PULL OBJECT DOWN.
+Happiness is a state of mind.	HAPPINESS STATE-OF-MIND.
+Happy New Year.	HAPPY NEW YEAR.
+Happy birthday.	HAPPY BIRTHDAY.
+Have you been to France.	F-R-A-N-C-E YOU GO-TO FINISH
+Have you eaten yet?	YOU EAT FINISH?
+Have you ever been to Paris?	P-A-R-I-S YOU GO-TO FINISH?
+He acted as if he didn't see me.	IX-he ACT-LIKE IX-he NOT SEE ME.
+He broke his leg playing soccer.	SOCCER, HIS LEG IX-he BREAK.
+He came from the gym.	GYM IX-he COME-FROM.
+He collects old coins.	OLD COIN HE COLLECT.
+He doesn't like seafood.	SEAFOOD, IX-he DON'T-LIKE.
+He fainted from the heat.	HEAT, IX-he FAINT.
+He felt relieved after the test.	TEST FINISH, IX-he FEEL RELIEVED.
+He has a good relationship with his boss.	HIS BOSS HE HAVE GOOD RELATIONSHIP.
+He has already left.	HE LEAVE FINISH.
+He has an ear infection.	EAR INFECTION  HAVE.
+He has brown hair.	IX-he HAIR BROWN.
+He hates waking up early.	EARLY WAKE-UP HE HATE.
+He is a doctor.	IX-he DOCTOR.
+He is a great cook.	IX-he GREAT COOK.
+He is a vegetarian.	IX-he VEGETARIAN.
+He is always so cheerful.	IX-he ALWAYS CHEERFUL.
+He is frustrated with his computer.	HIS COMPUTER, IX-he FRUSTRATED.
+He is getting married next year.	NEXT-YEAR HE MARRY.
+He is mowing the lawn.	LAWN, IX-he MOW.
+He is my best friend.	IX-he MY BEST FRIEND.
+He is my boyfriend.	IX-he MY BOYFRIEND.
+He is my father.	HE MY FATHER.
+He is very tall.	IX-he TALL-VERY.
+He is waiting at the corner.	CORNER IX-he WAIT.
+He is writing a letter.	IX-he WRITE LETTER.
+He lifted heavy weights.	HEAVY WEIGHT, THAT MAN LIFT.
+He likes to go fishing on Sundays.	SUNDAY HE LIKE GO-FISHING.
+He looks sad.	HE LOOK SAD.
+He needs money.	IX-he NEED MONEY.
+He plays guitar in a band.	BAND, IX-he PLAY GUITAR.
+He plays the guitar.	GUITAR IX-he PLAY.
+He remembers my name.	MY NAME HE REMEMBER.
+He scored the winning goal.	WINNING GOAL, THAT MAN SCORE.
+He seems nice.	IX-he SEEM NICE.
+He was angry about the news.	NEWS, IX-he ANGRY.
+He was found innocent.	THAT MAN FOUND INNOCENT.
+He was late because of the traffic.	TRAFFIC CAUSE IX-he LATE.
+He was surprised by the gift.	GIFT, IX-he SURPRISE.
+He was tired all day.	ALL-DAY HE TIRED.
+He works in a school.	HE WORK SCHOOL.
+Hello, how are you.	HELLO YOU HOW
+Help me with this.	THIS HELP ME PLEASE.
+Her blanket is soft and warm.	HER BLANKET SOFT WARM.
+Her blood pressure is high.	HER BLOOD-PRESSURE HIGH.
+Her dress is beautiful.	IX-she DRESS BEAUTIFUL.
+Her faith is important to her.	HER FAITH IMPORTANT FOR HER.
+Her grandmother is wise.	HER GRANDMOTHER WISE.
+His jacket is made of leather.	HIS JACKET LEATHER.
+His poetry is very moving.	HIS POETRY MOVING-VERY.
+His shoes are new.	IX-he SHOES NEW.
+His son is very curious.	HIS SON CURIOUS-VERY.
+Honesty is the best policy.	HONESTY BEST POLICY.
+Hope can get you through hard times.	HARD TIME, HOPE CAN HELP-YOU.
+How are you?	HOW YOU?
+How can I help?	ME HELP-you HOW?
+How do you know?	YOU KNOW HOW?
+How do you spell your last name?	YOUR LAST NAME YOU FINGERSPELL HOW?
+How does this work?	THIS WORK HOW?
+How have you been?	HOW YOU BEEN?
+How many books do you have?	BOOKS YOU HAVE HOW-MANY?
+How many people are there?	PEOPLE THERE HOW-MANY?
+How much does it cost?	COST HOW-MUCH?
+Hurry up.	HURRY-UP.
+I agree with you.	ME AGREE WITH YOU.
+I agree with your idea.	YOUR IDEA, ME AGREE.
+I always drink coffee in the morning.	MORNING ME ALWAYS DRINK COFFEE.
+I am a student.	ME STUDENT.
+I am certain about my choice.	MY CHOICE, ME CERTAIN.
+I am confused by the instructions.	INSTRUCTIONS, ME CONFUSED.
+I am deaf.	ME DEAF.
+I am fine, thank you.	ME FINE THANKS.
+I am from America.	ME FROM A-M-E-R-I-C-A.
+I am from New York.	ME FROM N-E-W Y-O-R-K.
+I am going to a friend's party.	FRIEND PARTY ME GO-TO.
+I am going to the store.	ME GO-TO STORE.
+I am happy to see you.	SEE YOU ME HAPPY.
+I am hearing.	ME HEARING.
+I am hungry.	ME HUNGRY.
+I am jealous of her new car.	HER NEW #CAR, ME JEALOUS.
+I am learning ASL.	ME LEARN A-S-L.
+I am learning to cook.	ME LEARN COOK.
+I am looking for new shoes.	ME LOOK-FOR NEW SHOE.
+I am looking for the key that I lost yesterday.	YESTERDAY KEY ME LOSE, NOW ME LOOK-FOR.
+I am on a basketball team.	BASKETBALL TEAM ME JOIN.
+I am reading a book.	ME READ BOOK.
+I am reading a classic novel.	ME READ CLASSIC NOVEL.
+I am sick.	ME SICK.
+I am so tired that I could sleep for a week.	ME SO TIRED, ME CAN SLEEP ONE WEEK.
+I am standing next to the car.	#CAR ME STAND-NEAR.
+I am thirsty.	ME THIRSTY.
+I am tired.	ME TIRED.
+I am very happy today.	TODAY ME HAPPY-VERY.
+I analyzed the problem carefully.	PROBLEM ME ANALYZE CAREFUL.
+I apologize for my mistake.	MY MISTAKE ME APOLOGIZE.
+I appreciate your help.	YOUR HELP ME APPRECIATE.
+I ate lunch an hour ago.	ONE-HOUR-PAST ME EAT LUNCH.
+I believe you can do it.	ME BELIEVE YOU CAN DO.
+I believe you.	ME BELIEVE YOU.
+I bought tickets for the opera.	OPERA, ME BUY TICKET.
+I broke my arm.	MY ARM ME BREAK.
+I brush my teeth before bed.	BEFORE BED ME BRUSH-TEETH.
+I clean my house every Saturday.	EVERY SATURDAY ME CLEAN HOUSE.
+I cleaned the house while you were out.	YOU GONE, ME CLEAN HOUSE.
+I collect stamps.	STAMP ME COLLECT.
+I considered all the possibilities.	ALL POSSIBILITY ME CONSIDER.
+I cooked dinner at home.	HOME ME COOK DINNER.
+I decided to take the first offer.	FIRST OFFER ME DECIDE TAKE.
+I disagree with her.	SHE ME DISAGREE.
+I disagree with that statement.	THAT STATEMENT, ME DISAGREE.
+I disagree.	ME DISAGREE.
+I don't believe him.	HE ME DONT BELIEVE.
+I don't know whether to laugh or cry.	LAUGH CRY ME DON'T-KNOW WHICH.
+I don't like coffee.	COFFEE ME DON'T-LIKE.
+I don't like vegetables.	VEGETABLES ME DON'T-LIKE.
+I don't understand.	ME UNDERSTAND NOT.
+I doubt that is true.	ME DOUBT THAT TRUE.
+I eat breakfast every morning.	EVERY-MORNING ME EAT BREAKFAST.
+I enjoy hiking in the mountains.	MOUNTAIN, ME ENJOY HIKE.
+I enjoy listening to jazz music.	JAZZ MUSIC ME ENJOY LISTEN.
+I enjoy walking around the city.	CITY, ME ENJOY WALK-AROUND.
+I enjoy watching movies.	MOVIES ME ENJOY WATCH.
+I exercise three times a week.	WEEKLY THREE TIMES ME EXERCISE.
+I feel better now.	NOW ME FEEL BETTER.
+I feel calm and relaxed.	ME FEEL CALM RELAXED.
+I feel dizzy.	ME FEEL DIZZY.
+I feel great.	ME FEEL GREAT.
+I feel much better now.	NOW ME FEEL BETTER-VERY.
+I feel sick today.	TODAY ME FEEL SICK.
+I feel so tired.	ME FEEL TIRED-VERY.
+I feel strongly about this issue.	THIS ISSUE, ME FEEL STRONG.
+I feel that we should wait.	ME FEEL WE SHOULD WAIT.
+I finally solved the puzzle.	PUZZLE ME FINALLY SOLVE.N
+I find gardening very relaxing.	GARDENING ME FIND RELAXING-VERY.
+I forgot my umbrella.	MY UMBRELLA ME FORGET.
+I forgot your name.	YOUR NAME ME FORGET.
+I get home around 6 PM.	6-PM AROUND ME ARRIVE HOME.
+I go running every morning.	EVERY-MORNING ME GO-RUN.
+I go to sleep at 11 PM.	11-PM ME GO-TO-BED.
+I go to the gym every day.	EVERY-DAY ME GO GYM.
+I go to work by car.	WORK ME DRIVE-TO.
+I got caught in the rain without an umbrella.	RAIN, ME CAUGHT-IN, NO UMBRELLA.
+I had to go to court.	COURT ME MUST GO.
+I have a headache.	MY HEAD HURT.
+I have a large family.	ME HAVE LARGE FAMILY.
+I have a new idea for a project.	PROJECT, ME HAVE NEW IDEA.
+I have a question.	ME HAVE QUESTION.
+I have a terrible headache.	HEADACHE TERRIBLE ME HAVE.
+I have an appointment at 10 AM.	10-AM ME HAVE APPOINTMENT.
+I have an appointment with the dentist.	DENTIST ME HAVE APPOINTMENT.
+I have been waiting for a long time.	ME WAIT LONG-TIME.
+I have finished my work.	MY WORK ME FINISH.
+I have health insurance.	HEALTH INSURANCE ME HAVE.
+I have one sister.	ME HAVE ONE SISTER.
+I have to do the laundry.	LAUNDRY ME MUST DO.
+I have to go to work.	ME MUST GO WORK.
+I have to make a difficult choice.	ME MUST MAKE DIFFICULT CHOICE.
+I have two brothers.	ME HAVE TWO BROTHER.
+I have two brothers.	ME HAVE TWO BROTHER++.
+I have two options: study or watch a movie.	ME HAVE TWO CHOICE: STUDY OR WATCH MOVIE.
+I hope the weather is nice for the picnic.	PICNIC, ME HOPE WEATHER NICE.
+I joined a local gym.	LOCAL GYM ME JOIN.
+I like listening to music.	MUSIC LISTEN ME LIKE.
+I like reading books in my free time.	MY FREE-TIME, ME LIKE READ BOOK++.
+I like to build model airplanes.	MODEL AIRPLANE ME LIKE BUILD.
+I like to listen to music.	MUSIC ME LIKE LISTEN.
+I like to play soccer.	SOCCER ME LIKE PLAY.
+I like to read books.	BOOKS ME LIKE READ.
+I like to travel by boat.	BOAT TRAVEL ME LIKE.
+I like your drawing.	YOUR DRAWING ME LIKE.
+I live on the third floor.	THIRD FLOOR ME LIVE.
+I lost my keys.	MY KEYS ME LOSE.
+I lost my receipt.	MY RECEIPT ME LOSE.
+I love exploring new places.	NEW PLACE++ EXPLORE ME LOVE.
+I love my family very much.	ME LOVE MY FAMILY VERY-MUCH.
+I love my family.	ME LOVE MY FAMILY.
+I love my grandparents.	MY GRANDPARENTS ME LOVE.
+I love spicy food.	SPICY FOOD ME LOVE.
+I love the sound of rain.	RAIN SOUND ME LOVE.
+I love to travel.	TRAVEL ME LOVE.
+I met a new person today.	TODAY ME MEET NEW PERSON.
+I miss my family.	MY FAMILY ME MISS.
+I missed the bus.	BUS ME MISS.
+I need a shopping cart.	SHOPPING-CART ME NEED.
+I need help.	ME NEED HELP.
+I need to book a flight.	FLIGHT ME NEED BOOK.
+I need to buy groceries.	ME NEED BUY GROCERIES.
+I need to buy many gifts.	ME NEED BUY MANY GIFT.
+I need to drive to the city.	CITY ME NEED DRIVE-TO.
+I need to get a flu shot.	FLU SHOT ME NEED GET.
+I need to get my teeth cleaned.	MY TEETH, ME NEED CLEAN.
+I need to go home.	ME NEED GO HOME.
+I need to go to the airport.	AIRPORT ME NEED GO-TO.
+I need to go to the pharmacy.	PHARMACY ME NEED GO-TO.
+I need to go to the store and buy milk.	ME NEED GO STORE BUY MILK.
+I need to go to the store.	ME NEED GO STORE.
+I need to mail these letters.	THESE LETTER ME NEED MAIL.
+I need to make an appointment for next month.	NEXT-MONTH ME NEED MAKE APPOINTMENT.
+I need to organize my thoughts.	MY THOUGHTS ME NEED ORGANIZE.
+I need to pack my suitcase.	MY SUITCASE ME NEED PACK.
+I need to see a doctor.	ME NEED SEE DOCTOR.
+I need to stretch before I work out.	BEFORE WORK-OUT, ME NEED STRETCH.
+I need to study for a test.	ME NEED STUDY FOR TEST.
+I need to take medicine.	MEDICINE ME NEED TAKE.
+I need to wake up early tomorrow.	TOMORROW ME NEED WAKE-UP EARLY.
+I need to wash my hands.	ME NEED WASH-HANDS.
+I need to wash the dishes.	DISHES ME NEED WASH.
+I need to wash the dishes.	DISH++ ME NEED WASH.
+I never eat fast food.	FAST FOOD ME NEVER EAT.
+I owe you one.	ME OWE YOU.
+I passed the test.	TEST ME PASS
+I pay my bills at the end of the month.	MONTH END ME PAY BILLS.
+I planted some flowers in the garden.	GARDEN ME PLANT FLOWER.
+I prefer tea over coffee.	TEA, COFFEE, ME PREFER TEA.
+I prefer tea over coffee.	TEA COFFEE ME PREFER TEA.
+I prefer to read a book at home.	HOME ME PREFER READ BOOK.
+I pulled a muscle while exercising.	EXERCISE, ME PULL MUSCLE.
+I relax in the evening.	EVENING ME RELAX.
+I respect your opinion, but I disagree.	YOUR OPINION ME RESPECT, BUT DISAGREE.
+I saw him last week.	LAST-WEEK ME SEE HE.
+I saw several deer in the forest.	FOREST ME SEE MANY DEER.
+I see a bird in the tree.	TREE BIRD ME SEE.
+I sometimes read before sleep.	BEFORE SLEEP ME SOMETIMES READ.
+I study in the afternoon.	AFTERNOON ME STUDY.
+I suggest we leave now.	ME SUGGEST WE LEAVE NOW.
+I support your decision.	YOUR DECISION ME SUPPORT.
+I take a shower in the morning.	MORNING ME SHOWER.
+I think I caught a cold.	COLD ME THINK CATCH.
+I think I have a fever.	ME THINK HAVE FEVER.
+I think that is a bad idea.	ME THINK THAT BAD IDEA.
+I think we should wait.	ME THINK US-plural SHOULD WAIT.
+I think you are right.	ME THINK YOU RIGHT.
+I took my books back to the library.	MY BOOK ME RETURN LIBRARY.
+I trust your judgment.	YOUR JUDGMENT ME TRUST.
+I understand the problem.	PROBLEM ME UNDERSTAND.
+I used to live in Chicago.	PAST ME LIVE C-H-I-C-A-G-O.
+I usually check my email first thing.	MORNING FIRST ME CHECK E-M-A-I-L.
+I visited my friends.	ME VISIT MY FRIEND++.
+I wake up at sunrise every day.	EVERY-DAY SUNRISE ME WAKE-UP.
+I want to eat pizza.	ME WANT EAT PIZZA.
+I want to learn another language.	ME WANT LEARN OTHER LANGUAGE.
+I watch football games on Sunday.	SUNDAY, ME WATCH FOOTBALL GAME.
+I will be busy this weekend.	THIS WEEKEND ME BUSY.
+I will buy milk and eggs.	ME WILL BUY MILK E-G-G-S.
+I will call you later.	LATER ME CALL YOU.
+I will call you tonight.	TONIGHT ME CALL YOU.
+I will cook tonight.	TONIGHT ME COOK.
+I will do laundry on Sunday.	SUNDAY ME DO LAUNDRY.
+I will eat dinner soon.	SOON ME EAT DINNER.
+I will finish my work before I go home.	ME FINISH WORK BEFORE GO HOME.
+I will finish the project in the near future.	NEAR FUTURE, ME FINISH PROJECT.
+I will go to sleep soon.	SOON ME GO-TO-BED.
+I will graduate next year.	NEXT-YEAR ME GRADUATE.
+I will help you after I finish this.	THIS ME FINISH, THEN ME HELP-YOU.
+I will see you in two days.	TWO DAY, ME SEE YOU.
+I will take a taxi.	TAXI ME WILL TAKE.
+I will wait here until you get back.	YOU RETURN, ME WILL WAIT HERE.
+I will wake up early tomorrow.	TOMORROW ME WAKE-UP EARLY.
+I woke up at 7 AM.	7-AM ME WAKE-UP.
+I woke up early this morning.	THIS-MORNING ME WAKE-UP EARLY.
+I work every day.	EVERY-DAY ME WORK.
+I work far from home.	HOME ME WORK FAR.
+I work in an office.	ME WORK OFFICE.
+I would like a glass of water.	WATER, GLASS, ME WANT.
+I would like to order now.	NOW ME WANT ORDER.
+I would like to return this item.	THIS ITEM ME WANT RETURN.
+I would rather stay home than go to the party.	PARTY GO, ME PREFER STAY HOME.
+I'd like to introduce my friend.	ME WANT INTRODUCE MY FRIEND.
+I'll have the pasta.	PASTA ME WILL HAVE.
+I'll see you later.	LATER SEE YOU.
+I'm a big fan of science fiction movies.	SCIENCE FICTION MOVIE, ME BIG-FAN.
+I'm a vegetarian.	ME VEGETARIAN.
+I'm allergic to penicillin.	P-E-N-I-C-I-L-L-I-N ME ALLERGIC.
+I'm cooking dinner now.	NOW ME COOK DINNER.
+I'm craving chocolate.	CHOCOLATE ME CRAVE.
+I'm excited about the trip.	TRIP, ME EXCITED.
+I'm feeling a little lonely.	ME FEEL LONELY LITTLE-BIT.
+I'm full.	ME FULL.
+I'm going on vacation next week.	NEXT-WEEK ME GO VACATION.
+I'm going to bed.	ME GO-TO-BED.
+I'm going to take a shower.	ME GO-TO-SHOWER.
+I'm hopeful for the future.	FUTURE, ME HOPEFUL.
+I'm hungry.	ME HUNGRY.
+I'm just looking, thank you.	ME LOOK-AROUND ONLY, THANKS.
+I'm learning a new language.	NEW LANGUAGE ME LEARN.
+I'm on a diet.	ME ON-DIET.
+I'm proud of your accomplishments.	YOUR ACCOMPLISHMENT++, ME PROUD.
+I'm sorry for being late.	ME SORRY LATE.
+I'm sorry.	ME SORRY.
+I'm thirsty.	ME THIRSTY.
+I'm tidying up the living room.	LIVING-ROOM ME TIDY-UP.
+I'm trying to figure this out.	THIS ME TRY FIGURE-OUT.
+I'm worried about the exam.	EXAM, ME WORRIED.
+If you study hard, you will pass the test.	YOU STUDY HARD, TEST YOU WILL PASS.
+Ignorance of the law is not an excuse.	LAW IGNORANT NOT EXCUSE.
+Imagination is more important than knowledge.	IMAGINATION MORE IMPORTANT THAN KNOWLEDGE.
+In my opinion, the movie was boring.	MY OPINION, MOVIE BORING.
+In the future, cars will fly.	FUTURE CAR WILL FLY.
+In the past, people wrote letters.	PAST PEOPLE WRITE LETTER.
+Is anyone home?	HOME ANYONE THERE?
+Is he your brother?	IX-he YOUR BROTHER?
+Is it raining outside?	OUTSIDE RAIN?
+Is she coming with us?	IX-she COME WITH US-plural?
+Is that your final decision?	THAT YOUR FINAL DECIDE?
+Is the answer correct?	ANSWER RIGHT?
+Is the library open now?	NOW LIBRARY OPEN?
+Is this on sale?	THIS ON-SALE?
+Is this seat taken?	THIS SEAT TAKEN?
+Is this your bag?	THIS YOUR BAG?
+It is 3 o'clock.	NOW TIME 3.
+It is cold today.	TODAY COLD.
+It is important to obey the law.	LAW IMPORTANT OBEY.
+It is very hot outside.	OUTSIDE HOT-VERY.
+It looks like it's going to rain.	LOOK-LIKE WILL RAIN.
+It started to rain.	RAIN START.
+It was nice to meet you.	NICE MEET YOU.
+It's a beautiful sunny day.	TODAY SUNNY BEAUTIFUL DAY.
+It's a bit chilly this morning.	THIS-MORNING CHILLY LITTLE-BIT.
+It's cloudy outside.	OUTSIDE CLOUDY.
+It's freezing cold today.	TODAY FREEZING COLD.
+It's hailing outside.	OUTSIDE HAIL.
+It's hot and humid.	HOT HUMID.
+It's important to drink a lot of water.	WATER DRINK A-LOT IMPORTANT.
+It's just a small cut.	CUT SMALL ONLY.
+It's my pleasure to help.	HELP YOU, MY PLEASURE.
+Justice should be for everyone.	JUSTICE SHOULD FOR EVERYONE.
+Kindness costs nothing.	KINDNESS COST NOTHING.
+Knowledge gives you power.	KNOWLEDGE GIVE YOU POWER.
+Last night, I watched a movie.	LAST-NIGHT ME WATCH MOVIE.
+Last year, I visited my family.	LAST-YEAR ME VISIT MY FAMILY.
+Let me know if you need anything.	NEED ANYTHING, LET-me-KNOW.
+Let's agree to disagree.	US-TWO AGREE DISAGREE.
+Let's brainstorm some ideas.	US BRAINSTORM IDEA.
+Let's check another store.	US-TWO CHECK OTHER STORE.
+Let's eat.	LET'S EAT.
+Let's focus on the main issue.	MAIN ISSUE US FOCUS.
+Let's get some coffee.	COFFEE, US-TWO GET.
+Let's go out for dinner.	DINNER, US-TWO GO-OUT.
+Let's go out to eat.	US-TWO GO-OUT EAT.
+Let's go swimming.	US-TWO GO SWIM.
+Let's go to the mall.	MALL US-TWO GO.
+Let's go to the park.	US-TWO GO PARK.
+Let's go.	LET'S GO.
+Let's have a picnic.	PICNIC, US-plural HAVE.
+Let's keep in touch.	US KEEP-IN-TOUCH.
+Let's make a plan.	US MAKE PLAN.
+Let's make a reservation.	RESERVATION US-TWO MAKE.
+Let's meet at the park.	PARK US-TWO MEET.
+Let's order takeout.	TAKEOUT, US-TWO ORDER.
+Let's plan a trip for next year.	NEXT-YEAR, US-plural PLAN TRIP.
+Let's start.	LET'S-START.
+Let's take a picture.	US-TWO TAKE-PICTURE.
+Let's think about the consequences.	CONSEQUENCE US THINK-ABOUT.
+Let's try a new strategy.	US TRY NEW STRATEGY.
+Let's watch a movie tonight.	TONIGHT, MOVIE US-TWO WATCH.
+Let's work to stop climate change.	US-plural WORK STOP CLIMATE-CHANGE.
+Listen carefully to the instructions.	INSTRUCTIONS, LISTEN CAREFUL.
+Listen to me.	LISTEN ME.
+Look at that.	LOOK AT THAT.
+Love is a powerful emotion.	LOVE POWERFUL EMOTION.
+Many people use the subway.	MANY PEOPLE USE SUBWAY.
+Many plants grow in the jungle.	JUNGLE, MANY PLANT GROW.
+Merry Christmas.	MERRY CHRISTMAS.
+My allergies are bad this season.	THIS SEASON, MY ALLERGY++ BAD.
+My appointment is at noon.	MY APPOINTMENT 12-NOON.
+My aunt and uncle are coming for dinner.	MY AUNT UNCLE COME FOR DINNER.
+My aunt is funny.	MY AUNT FUNNY.
+My back hurts.	MY BACK HURT.
+My back is sore.	MY BACK SORE.
+My backpack is heavy.	MY BACKPACK HEAVY.
+My bedroom is messy.	MY BEDROOM MESSY.
+My birthday is in August.	MY BIRTHDAY IN AUGUST.
+My boss is demanding.	MY BOSS DEMANDING.
+My boss is very professional.	MY BOSS PROFESSIONAL-VERY.
+My brother is older than me.	MY BROTHER OLDER-THAN ME.
+My brother is younger than me.	MY BROTHER YOUNGER-THAN ME.
+My computer is slow.	MY COMPUTER SLOW.
+My cousin lives in another country.	MY COUSIN LIVE OTHER COUNTRY.
+My cousin lives in another state.	MY COUSIN LIVE OTHER STATE.
+My coworker is helpful.	MY COWORKER HELPFUL.
+My dentist appointment is tomorrow.	TOMORROW DENTIST APPOINTMENT ME HAVE.
+My dog is playful.	MY DOG PLAYFUL.
+My family is important to me.	MY FAMILY IMPORTANT TO-ME.
+My family lives in a house.	MY FAMILY LIVE HOUSE.
+My father is an engineer.	MY FATHER ENGINEER.
+My father is tall with brown hair.	MY FATHER TALL, HAIR BROWN.
+My favorite color is green.	MY FAVORITE COLOR GREEN.
+My favorite food is pasta.	MY FAVORITE FOOD P-A-S-T-A.
+My favorite food is pizza.	MY FAVORITE FOOD PIZZA.
+My favorite subject is science.	MY FAVORITE SUBJECT SCIENCE.
+My friend is a talented sculptor.	MY FRIEND TALENTED SCULPTOR.
+My friend is funny and outgoing.	MY FRIEND FUNNY OUTGOING.
+My grandfather tells good stories.	MY GRANDFATHER TELL GOOD STORY++.
+My grandmother is visiting.	MY GRANDMOTHER VISIT.
+My head hurts.	MY HEAD HURT.
+My hobby is painting.	MY HOBBY PAINT.
+My hobby is photography.	MY HOBBY PHOTOGRAPHY.
+My job is interesting.	MY #JOB INTERESTING.
+My mother is a teacher.	MY MOTHER TEACHER.
+My name is Sam.	MY NAME S-A-M.
+My neighbor is quiet.	MY NEIGHBOR QUIET.
+My neighbor is very friendly.	MY NEIGHBOR FRIENDLY-VERY.
+My neighbors are very friendly.	MY NEIGHBOR FRIENDLY-VERY.
+My nephew is very cute.	MY NEPHEW CUTE-VERY.
+My niece loves to draw.	MY NIECE LOVE DRAW.
+My parents are proud of me.	MY PARENTS PROUD-OF ME.
+My parents are visiting next week.	NEXT-WEEK MY PARENTS VISIT.
+My passport is in my bag.	MY PASSPORT IN MY BAG.
+My philosophy is to be kind.	MY PHILOSOPHY BE KIND.
+My phone is small and thin.	MY PHONE SMALL THIN.
+My school is close to my house.	MY SCHOOL NEAR MY HOUSE.
+My shirt is blue.	MY SHIRT BLUE.
+My shirt is red.	MY SHIRT RED.
+My sister is generous.	MY SISTER GENEROUS.
+My sister is older than me.	MY SISTER OLDER-THAN ME.
+My sister-in-law is a doctor.	MY SISTER-IN-LAW DOCTOR.
+My stomach hurts.	MY STOMACH HURT.
+My teacher is patient and smart.	MY TEACHER PATIENT SMART.
+My throat is sore.	MY THROAT SORE.
+My uncle is tall.	MY UNCLE TALL.
+My values guide my choices.	MY VALUE GUIDE MY CHOICE.
+My vision is blurry.	MY VISION BLURRY.
+My whole family gets together for the holidays.	HOLIDAY, MY WHOLE FAMILY GATHER.
+Next week, I am going on vacation.	NEXT-WEEK ME GO VACATION.
+Nice to meet you.	NICE MEET YOU.
+Open the door.	DOOR OPEN.
+Our team won the championship.	OUR TEAM WIN CHAMPIONSHIP.
+Pardon me, I didn't hear you.	PARDON-ME, ME NOT HEAR YOU.
+Pass me the salt.	SALT PASS ME.
+Patience is a virtue.	PATIENCE VIRTUE.
+Pay attention in class.	CLASS, PAY-ATTENTION.
+Photography is my passion.	PHOTOGRAPHY MY PASSION.
+Photosynthesis is how plants make food.	PHOTOSYNTHESIS HOW PLANT MAKE FOOD.
+Please be quiet.	QUIET PLEASE.
+Please close the door.	DOOR CLOSE PLEASE.
+Please make yourself at home.	MAKE-YOURSELF-AT-HOME.
+Please open the window.	WINDOW OPEN PLEASE.
+Please sign that again slowly.	AGAIN SIGN SLOW PLEASE.
+Please sit down.	SIT-DOWN PLEASE.
+Please take out the trash.	TRASH TAKE-OUT PLEASE.
+Please tell me if you need anything.	YOU NEED SOMETHING, TELL-ME PLEASE.
+Please turn off the lights.	LIGHTS TURN-OFF PLEASE.
+Please wait a minute.	WAIT ONE-MINUTE PLEASE.
+Pollution is a serious problem.	POLLUTION SERIOUS PROBLEM.
+Practice is important to improve.	IMPROVE, PRACTICE IMPORTANT.
+Prevention is better than cure.	PREVENT BETTER-THAN CURE.
+Put the book back on the shelf.	BOOK PUT-BACK ON SHELF.
+Recycling helps reduce waste.	RECYCLE HELP REDUCE WASTE.
+Regular exercise is good for your health.	REGULAR EXERCISE GOOD FOR YOUR HEALTH.
+Remember to drink plenty of water.	REMEMBER DRINK WATER PLENTY.
+School is important.	SCHOOL IMPORTANT.
+Scientific theories require evidence.	SCIENCE THEORY NEED EVIDENCE.
+She enjoys reading.	READING IX-she ENJOY.
+She enjoys writing poetry.	POETRY HE ENJOY WRITE.
+She feels sick.	IX-she FEEL SICK.
+She felt embarrassed.	IX-she FEEL EMBARRASSED.
+She forgot her keys.	HER KEYS SHE FORGET.
+She has blue eyes.	IX-she EYES BLUE.
+She introduced me to her boyfriend.	HER BOYFRIEND SHE INTRODUCE ME.
+She is a professional tennis player.	PROFESSIONAL TENNIS PLAYER THAT WOMAN.
+She is allergic to peanuts.	PEANUT, IX-she ALLERGIC.
+She is an artist.	IX-she ARTIST.
+She is cooking dinner.	IX-she COOK DINNER.
+She is in the waiting room.	WAITING ROOM, SHE THERE.
+She is learning to dance salsa.	S-A-L-S-A DANCE SHE LEARN.
+She is my girlfriend.	IX-she MY GIRLFRIEND.
+She is my sister.	SHE MY SISTER.
+She is not only smart but also kind.	IX-she SMART AND KIND.
+She is scared of spiders.	SPIDER++, IX-she SCARED.
+She is smart.	IX-she SMART.
+She is studying to become a lawyer.	LAWYER, THAT WOMAN STUDY BECOME.
+She is very close with her sister.	HER SISTER SHE CLOSE-WITH.
+She looks sad.	IX-she LOOK SAD.
+She loves to dance.	DANCE IX-she LOVE.
+She loves to paint landscapes.	LANDSCAPE PAINTING IX-she LOVE.
+She needs a coffee.	IX-she NEED COFFEE.
+She needs to have surgery.	SURGERY IX-she NEED HAVE.
+She recovered quickly from her illness.	HER ILLNESS, IX-she RECOVER FAST.
+She takes pottery classes on weekends.	WEEKEND, THAT WOMAN TAKE POTTERY CLASS.
+She was disappointed with the result.	RESULT, IX-she DISAPPOINTED.
+She will arrive soon.	SOON IX-she ARRIVE.
+She works at home.	SHE WORK HOME.
+Should I wait here?	ME WAIT HERE SHOULD?
+Show me how.	SHOW-ME HOW.
+Sit down.	SIT DOWN.
+Some people believe in fate.	SOME PEOPLE BELIEVE FATE.
+Space exploration is fascinating.	SPACE EXPLORE FASCINATING.
+Stand up.	STAND UP.
+Stop talking so loudly.	STOP TALK LOUD.
+Street art can be very creative.	STREET ART CAN BE CREATIVE-VERY.
+Success requires hard work.	SUCCESS NEED WORK-HARD.
+Summer is my favorite season.	SUMMER MY FAVORITE SEASON.
+Swimming is great for your whole body.	SWIMMING GREAT FOR YOUR WHOLE BODY.
+Take this medicine three times a day.	THIS MEDICINE, EVERY-DAY THREE-TIMES YOU TAKE.
+Take your medicine.	MEDICINE YOU TAKE.
+Taxes are used for public services.	TAX USE FOR PUBLIC SERVICE.
+Teamwork is key to winning.	WINNING, TEAMWORK KEY.
+Technology is based on scientific principles.	TECHNOLOGY BASE-ON SCIENCE PRINCIPLE.
+Tell me the story.	STORY TELL-ME.
+Thank you for the wonderful gift.	WONDERFUL GIFT, THANK YOU.
+Thank you for your help.	YOUR HELP THANKS.
+That argument is not logical.	THAT ARGUMENT NOT LOGICAL.
+That is a beautiful outfit.	THAT OUTFIT BEAUTIFUL.
+That is a good idea.	THAT GOOD IDEA.
+That is beautiful.	THAT BEAUTIFUL.
+That is the reason why I was upset.	THAT REASON WHY ME UPSET.
+That is wrong.	THAT WRONG.
+That man has a long beard.	THAT MAN HAVE LONG BEARD.
+That painting uses bold colors.	THAT PAINTING USE BOLD COLOR.
+That person looks familiar.	THAT PERSON LOOK FAMILIAR.
+That person seems honest.	THAT PERSON SEEM HONEST.
+That shirt looks good on you.	THAT SHIRT LOOK-GOOD ON YOU.
+That statue is carved from marble.	THAT STATUE CARVED FROM MARBLE.
+That tree is very old.	THAT TREE OLD-VERY.
+That was a wise decision.	THAT DECISION WISE.
+That woman is very kind.	THAT WOMAN KIND-VERY.
+That's funny.	THAT FUNNY.
+The Supreme Court makes important decisions.	SUPREME-COURT MAKE IMPORTANT DECISION.
+The X-ray shows a fracture.	X-RAY SHOW FRACTURE.
+The alarm clock didn't go off.	ALARM-CLOCK NOT-WORK.
+The apple is red.	APPLE IT RED.
+The artist is creative.	THAT ARTIST CREATIVE.
+The athlete is strong and fast.	ATHLETE STRONG FAST.
+The athlete trained hard for the competition.	ATHLETE TRAIN HARD FOR COMPETITION.
+The baby has blue eyes.	BABY HAVE BLUE EYE.
+The baby is crying.	BABY CRYING.
+The baby is sleeping.	BABY SLEEP.
+The backpack is full of books.	BACKPACK FULL BOOK.
+The bakery smells wonderful.	BAKERY SMELL WONDERFUL.
+The ball is round.	BALL ROUND.
+The ball is under the chair.	BALL UNDER CHAIR.
+The ballet performance was graceful.	BALLET PERFORMANCE GRACEFUL.
+The bank is across from the library.	BANK ACROSS-FROM LIBRARY.
+The beach is beautiful.	BEACH BEAUTIFUL.
+The bear was searching for food.	BEAR SEARCH FOR FOOD.
+The bed is soft.	BED SOFT.
+The best solution is not always obvious.	BEST SOLUTION NOT ALWAYS OBVIOUS.
+The bill, please.	BILL PLEASE.
+The bird is singing.	BIRD SING.
+The blanket is warm.	BLANKET WARM.
+The book is old and dusty.	BOOK OLD DUSTY.
+The book is on the table.	BOOK ON TABLE.
+The book on the table is mine.	BOOK ON TABLE, THAT MINE.
+The book was interesting.	BOOK INTERESTING.
+The box is heavy.	BOX HEAVY.
+The boy is young.	BOY YOUNG.
+The brain is a complex organ.	BRAIN COMPLEX ORGAN.
+The bridge crosses the river.	BRIDGE CROSS RIVER.
+The building is enormous.	BUILDING ENORMOUS.
+The building is old.	BUILDING OLD.
+The cake is delicious.	CAKE DELICIOUS.
+The candy is sweet.	CANDY SWEET.
+The car is blue.	#CAR IT BLUE.
+The car is fast.	#CAR FAST.
+The car is red and shiny.	#CAR RED SHINY.
+The cat is on the table.	CAT ON TABLE.
+The cat is sleeping on the chair.	CAT SLEEP ON CHAIR.
+The chair is comfortable.	CHAIR COMFORTABLE.
+The changing rooms are over there.	CHANGING ROOM THERE.
+The child is shy around strangers.	THAT CHILD SHY WITH STRANGER.
+The children are playing in the backyard.	BACKYARD, CHILDREN++ PLAY.
+The children are playing outside.	CHILDREN++ PLAY OUTSIDE.
+The children love the playground.	CHILDREN LOVE PLAYGROUND.
+The city council has a meeting.	CITY-COUNCIL HAVE MEETING.
+The city hall is a beautiful building.	CITY-HALL BUILDING BEAUTIFUL.
+The class is difficult.	CLASS DIFFICULT.
+The coffee is bitter.	COFFEE BITTER.
+The concert was amazing.	CONCERT AMAZING.
+The country has a president.	COUNTRY HAVE PRESIDENT.
+The cup is empty.	CUP EMPTY.
+The desert can be a beautiful place.	DESERT CAN BE BEAUTIFUL PLACE.
+The discovery changed our understanding.	DISCOVERY CHANGE OUR UNDERSTANDING.
+The doctor gave me a prescription.	PRESCRIPTION, DOCTOR GIVE-me.
+The dog is running fast.	DOG RUN FAST.
+The door is open.	DOOR OPEN.
+The doorbell is ringing.	DOORBELL RING.
+The earth revolves around the sun.	EARTH REVOLVE-AROUND SUN.
+The event happened a long time ago.	EVENT HAPPEN LONG-AGO.
+The feather is light.	FEATHER LIGHT.
+The film festival shows independent movies.	FILM FESTIVAL SHOW INDEPENDENT MOVIE.
+The final score was very close.	FINAL SCORE CLOSE-VERY.
+The fish is swimming.	FISH SWIM.
+The floor is clean.	FLOOR CLEAN.
+The floor is hard.	FLOOR HARD.
+The flower is delicate.	FLOWER DELICATE.
+The fog is very thick.	FOG THICK-VERY.
+The food is delicious.	FOOD DELICIOUS.
+The food is hot.	FOOD HOT.
+The food was delicious.	FOOD DELICIOUS.
+The forest fire was devastating.	FOREST-FIRE DEVASTATING.
+The forest is dense.	FOREST DENSE.
+The fountain in the square is famous.	SQUARE FOUNTAIN FAMOUS.
+The four seasons are spring, summer, fall, and winter.	FOUR SEASON: SPRING, SUMMER, FALL, WINTER.
+The fruit is fresh.	FRUIT FRESH.
+The future is what we make it.	FUTURE WE MAKE.
+The girl is happy.	GIRL HAPPY.
+The girl wore a red dress.	GIRL WEAR RED DRESS.
+The government passed a new bill.	GOVERNMENT PASS NEW BILL.
+The grass is green.	GRASS GREEN.
+The holidays are in December.	HOLIDAY IN DECEMBER.
+The hospital is on the next street.	HOSPITAL ON NEXT STREET.
+The house is big.	HOUSE BIG.
+The human body has many systems.	HUMAN BODY HAVE MANY SYSTEM.
+The ice is freezing.	ICE FREEZING.
+The judge listened to the case.	JUDGE LISTEN CASE.
+The keys are in the box.	KEYS IN BOX.
+The kitchen is clean.	KITCHEN CLEAN.
+The kitchen is next to the living room.	KITCHEN NEXT-TO LIVING-ROOM.
+The kitchen needs cleaning.	KITCHEN NEED CLEAN.
+The knife is sharp.	KNIFE SHARP.
+The lamp is beside the bed.	LAMP BESIDE BED.
+The lemon is sour.	LEMON SOUR.
+The library is a quiet place.	LIBRARY QUIET PLACE.
+The line is very long.	LINE LONG-VERY.
+The man at the counter was helpful.	MAN AT COUNTER HELP-me.
+The man is a pilot.	MAN PILOT.
+The man is strong.	MAN STRONG.
+The man was arrested for theft.	MAN ARREST FOR THEFT.
+The man whose car was stolen called the police.	MAN HIS #CAR STOLEN, IX-he CALL POLICE.
+The map shows the location.	MAP SHOW LOCATION.
+The marathon is a long race.	MARATHON LONG RACE.
+The market is always crowded.	MARKET ALWAYS CROWDED.
+The meeting starts in five minutes.	FIVE-MINUTE-FUTURE MEETING START.
+The meeting was cancelled.	MEETING CANCEL.
+The meeting was last month.	LAST-MONTH MEETING.
+The microscope reveals tiny organisms.	MICROSCOPE SHOW TINY ORGANISM.
+The milk is fresh.	MILK FRESH.
+The moon affects the ocean's tides.	MOON AFFECT OCEAN TIDE.
+The moon is full tonight.	TONIGHT MOON FULL.
+The mountains are majestic.	MOUNTAIN MAJESTIC.
+The mountains are tall.	MOUNTAIN++ TALL.
+The movie was long.	MOVIE LONG.
+The movie was short.	MOVIE SHORT.
+The movie we watched last night was fantastic.	LAST-NIGHT MOVIE WE-plural WATCH, IT WONDERFUL.
+The museum has a new exhibit.	MUSEUM HAVE NEW EXHIBIT.
+The museum preserves ancient artifacts.	MUSEUM PRESERVE ANCIENT ARTIFACT.
+The music is loud.	MUSIC LOUD.
+The musician is talented.	MUSICIAN TALENTED.
+The national park is protected land.	NATIONAL PARK LAND PROTECTED.
+The new computer is fast.	NEW COMPUTER FAST.
+The new employee seems hardworking.	NEW EMPLOYEE SEEM WORK-HARD.
+The new policy will affect everyone.	NEW POLICY AFFECT EVERYONE.
+The nurse will take your temperature.	NURSE WILL TAKE YOUR TEMPERATURE.
+The ocean is vast and deep.	OCEAN VAST DEEP.
+The office is downtown.	OFFICE DOWNTOWN.
+The old man walked slowly.	OLD MAN WALK SLOW.
+The orchestra played beautifully.	ORCHESTRA PLAY BEAUTIFUL.
+The paramedics arrived on time.	PARAMEDIC ARRIVE ON-TIME.
+The past is behind us.	PAST BEHIND.
+The pen is between the books.	PEN BETWEEN BOOK++.
+The photographer captures beautiful moments.	PHOTOGRAPHER CAPTURE BEAUTIFUL MOMENT.
+The pictures are on the wall.	PICTURE++ ON WALL.
+The pillow is fluffy.	PILLOW FLUFFY.
+The plane is taking off.	PLANE TAKE-OFF.
+The play had three acts.	PLAY HAVE THREE ACT.
+The police officer gave me a ticket.	POLICE-OFFICER GIVE-me TICKET.
+The police officer was brave.	POLICE-OFFICER BRAVE.
+The politician gave a speech.	POLITICIAN GIVE SPEECH.
+The post office opens at nine.	POST-OFFICE OPEN 9-AM.
+The power went out.	POWER OUTAGE.
+The public swimming pool is popular.	PUBLIC POOL POPULAR.
+The referee made a call.	REFEREE MAKE CALL.
+The remote is on the sofa.	REMOTE ON SOFA.
+The restaurant is around the corner.	RESTAURANT AROUND CORNER.
+The road is long and narrow.	ROAD LONG NARROW.
+The rock has a rough surface.	ROCK SURFACE ROUGH.
+The rock is heavy.	ROCK HEAVY.
+The room is quiet.	ROOM QUIET.
+The school is behind the park.	SCHOOL BEHIND PARK.
+The school is new.	SCHOOL NEW.
+The scientist conducted an experiment.	SCIENTIST DO EXPERIMENT.
+The show will begin shortly.	SHOW WILL START SOON.
+The sink is clogged.	SINK CLOGGED.
+The sky is blue.	SKY BLUE.
+The sky is clear.	SKY CLEAR.
+The snow is beautiful.	SNOW BEAUTIFUL.
+The sound of the waterfall was loud.	WATERFALL SOUND LOUD.
+The soup is too salty.	SOUP TOO-MUCH SALT.
+The stadium was full of fans.	STADIUM FULL FAN.
+The steak is cooked perfectly.	STEAK COOK PERFECT.
+The store is closing soon.	STORE SOON CLOSE.
+The story is long.	STORY LONG.
+The streets are busy in the morning.	MORNING, STREET BUSY.
+The sun is bright.	SUN BRIGHT.
+The sun is setting.	SUNSET.
+The sun rises in the morning.	MORNING, SUNRISE.
+The supermarket is crowded.	SUPERMARKET CROWDED.
+The table is dirty.	TABLE DIRTY.
+The teacher is explaining the lesson.	TEACHER EXPLAIN LESSON.
+The team captain is responsible.	TEAM CAPTAIN RESPONSIBLE.
+The telescope helps us see distant stars.	TELESCOPE HELP US SEE FAR STAR.
+The temperature is dropping.	TEMPERATURE DROP.
+The test was easy.	TEST EASY.
+The train arrives at noon.	TRAIN ARRIVE 12-NOON.
+The train is arriving now.	NOW TRAIN ARRIVE.
+The train left two hours ago.	TWO-HOUR-PAST TRAIN LEAVE.
+The tree is tall.	TREE TALL.
+The view from here is incredible.	FROM HERE VIEW INCREDIBLE.
+The volcano might erupt soon.	VOLCANO MAYBE SOON ERUPT.
+The waiter is very friendly.	WAITER FRIENDLY-VERY.
+The wall is a bright yellow color.	WALL COLOR BRIGHT YELLOW.
+The water is cold.	WATER COLD.
+The weather forecast was wrong again.	WEATHER FORECAST WRONG AGAIN.
+The weather is beautiful today.	TODAY WEATHER BEAUTIFUL.
+The wind is blowing very hard.	WIND BLOW HARD-VERY.
+The window is clean and clear.	WINDOW CLEAN CLEAR.
+The window is closed.	WINDOW CLOSE.
+The woman is a nurse.	WOMAN NURSE.
+The woman is smart.	WOMAN SMART.
+The woman who called is my boss.	WOMAN CALL, SHE MY BOSS.
+The wound needs to be cleaned.	WOUND NEED CLEAN.
+The writer published a new book.	WRITER PUBLISH NEW BOOK.
+The year is 2025.	YEAR 2-0-2-5.
+There are several theaters downtown.	DOWNTOWN HAVE SEVERAL THEATER.
+There was a thunderstorm last night.	LAST-NIGHT HAVE THUNDERSTORM.
+They are bored.	THEY BORED.
+They are friends.	THEY FRIEND++.
+They are getting married next month.	NEXT-MONTH THEY GET-MARRIED.
+They are talking.	THEY TALK.
+They have not started yet.	THEY NOT START YET.
+They have two children, a boy and a girl.	THEY HAVE TWO CHILDREN, BOY GIRL.
+They have two children.	THEY HAVE TWO CHILDREN.
+They hear the noise.	NOISE THEY HEAR.
+They like watching sports on TV.	T-V SPORTS WATCH THEY LIKE.
+They need to study.	THEY NEED STUDY.
+They sell fresh vegetables.	THAT STORE SELL FRESH VEGETABLE.
+They want to stay home.	HOME THEY WANT STAY.
+This dish is a local specialty.	THIS DISH LOCAL SPECIAL.
+This is the place where I grew up.	THIS PLACE ME GROW-UP.
+This is too expensive.	THIS TOO EXPENSIVE.
+This requires careful thought.	THIS NEED CAREFUL THINK.
+This restaurant has good reviews.	THIS RESTAURANT HAVE GOOD REVIEW++.
+This restaurant is my favorite.	THIS RESTAURANT MY FAVORITE.
+This soup is too salty.	THIS SOUP TOO-SALTY.
+This symphony is famous worldwide.	THIS SYMPHONY FAMOUS WORLDWIDE.
+This table is made of wood.	THIS TABLE WOOD.
+Time goes by so fast.	TIME PASS FAST.
+Time is a precious resource.	TIME PRECIOUS RESOURCE.
+Today is Thursday.	TODAY THURSDAY.
+Today is a beautiful day.	TODAY DAY BEAUTIFUL.
+Tomorrow I have a test.	TOMORROW ME HAVE TEST.
+Tomorrow will be Friday.	TOMORROW FRIDAY.
+Tomorrow will be a busy day.	TOMORROW DAY BUSY.
+Trust is hard to build and easy to break.	TRUST HARD BUILD EASY BREAK.
+Truth is subjective sometimes.	SOMETIMES TRUTH SUBJECTIVE.
+Try again.	TRY AGAIN.
+Try to do your best.	TRY YOUR BEST.
+Turn off the TV.	T-V TURN-OFF.
+Turn off the light.	LIGHT TURN-OFF.
+Turn on the light.	LIGHT TURN ON.
+Turn on the light.	LIGHT TURN-ON.
+Wait for me.	WAIT FOR ME.
+Wait for your turn.	WAIT YOUR TURN.
+Was the movie good?	MOVIE GOOD?
+Water freezes at zero degrees Celsius.	WATER FREEZE ZERO DEGREE CELSIUS.
+We are a team.	WE-plural TEAM.
+We are driving to the city.	CITY WE-plural DRIVE-TO.
+We are excited.	WE-plural EXCITED.
+We are going camping this weekend.	THIS WEEKEND WE GO CAMPING.
+We are playing a game.	WE-plural PLAY GAME.
+We are staying in a hotel.	HOTEL WE-plural STAY.
+We are visiting a new country.	NEW COUNTRY WE-plural VISIT.
+We ate at a small cafe.	WE-plural EAT SMALL CAFE.
+We enjoy hiking in the mountains.	MOUNTAIN HIKE WE-plural ENJOY.
+We had a barbecue yesterday.	YESTERDAY WE-plural HAVE B-B-Q.
+We have a family dinner every Sunday.	EVERY-SUNDAY WE-plural HAVE FAMILY DINNER.
+We have a meeting.	WE-plural HAVE MEETING.
+We have been friends for a long time.	WE-plural FRIEND LONG-TIME.
+We have different political views.	WE-plural HAVE DIFFERENT POLITICAL VIEW.
+We just arrived.	WE JUST ARRIVE.
+We like to solve puzzles together.	PUZZLE  US LIKE SOLVE TOGETHER.
+We must evaluate the situation.	SITUATION WE MUST EVALUATE.
+We must protect the environment.	ENVIRONMENT WE MUST PROTECT.
+We need a different approach.	WE NEED DIFFERENT APPROACH.
+We need to buy groceries.	GROCERIES, WE-plural NEED BUY.
+We need to buy more milk.	MILK, WE-plural NEED BUY MORE.
+We need to fight for justice.	US-plural NEED FIGHT FOR JUSTICE.
+We need to find a solution.	WE-plural NEED FIND SOLUTION.
+We need to leave.	WE-plural NEED LEAVE.
+We need to water the plants.	PLANT++ WE-plural NEED WATER.
+We see the sign.	SIGN WE SEE.
+We visited an art gallery downtown.	DOWNTOWN WE-plural VISIT ART GALLERY.
+We walked through the park.	PARK WE-plural WALK-THROUGH.
+We want to go outside.	OUTSIDE WE-plural WANT GO.
+We went hiking on the trail.	TRAIL WE-plural HIKE.
+We went to a party.	WE-plural GO PARTY.
+We will meet next week.	NEXT-WEEK WE-plural MEET.
+We will see you later.	LATER WE SEE YOU.
+Weigh the pros and cons.	WEIGH PROS CONS.
+Welcome to our home.	WELCOME OUR HOME.
+What are our options?	OUR OPTION WHAT?
+What are you doing?	YOU DO-DO WHAT?
+What are you thinking about.	YOU THINK-ABOUT WHAT
+What are your hobbies.	YOUR HOBBY WHAT
+What are your hobbies?	YOUR HOBBY++ WHAT?
+What did the teacher explain?	TEACHER EXPLAIN WHAT?
+What did you do last weekend.	PAST WEEKEND YOU DO WHAT
+What did you say?	YOU SAY WHAT?
+What do you do for fun?	FOR-FUN YOU DO-DO WHAT?
+What do you want to eat?	YOU WANT EAT WHAT?
+What do you want?	YOU WANT WHAT?
+What is that?	THAT WHAT?
+What is the meaning of life?	LIFE MEANING WHAT?
+What is the problem?	PROBLEM WHAT?
+What is the temperature today?	TODAY TEMPERATURE WHAT?
+What is your major?	YOUR MAJOR WHAT?
+What is your name.	YOUR NAME WHAT
+What is your perspective?	YOUR PERSPECTIVE WHAT?
+What is your phone number.	YOUR PHONE NUMBER WHAT
+What time is it.	TIME WHAT
+What's for breakfast?	BREAKFAST WHAT?
+What's for dinner?	DINNER WHAT?
+When did you arrive?	YOU ARRIVE WHEN?
+When does the class start?	CLASS START WHEN?
+When is the meeting?	MEETING WHEN?
+When is the next bus?	NEXT BUS WHEN?
+When is your birthday?	YOUR BIRTHDAY WHEN?
+When should we start?	WE START WHEN?
+When will you finish?	YOU FINISH WHEN?
+Where are we?	WE WHERE?
+Where are you from.	YOU FROM WHERE
+Where are you going?	YOU GO WHERE?
+Where can I find a map?	MAP ME FIND WHERE?
+Where can I find the milk?	MILK, WHERE FIND?
+Where did you buy that shirt?	THAT SHIRT YOU BUY WHERE?
+Where did you park the car.	#CAR YOU PARK WHERE
+Where did you park the car?	#CAR YOU PARK WHERE?
+Where do you live?	YOU LIVE WHERE?
+Where does your friend live.	YOUR FRIEND LIVE WHERE
+Where is my phone?	MY PHONE WHERE?
+Where is the bathroom.	BATHROOM WHERE
+Where is the nearest restaurant?	RESTAURANT NEAR WHERE?
+Which color do you prefer?	COLOR YOU PREFER WHICH?
+Which one is yours?	YOURS WHICH?
+Which way should we go?	WE GO-TO WHICH WAY?
+Who are you?	YOU WHO?
+Who is coming to the party?	PARTY WHO COME?
+Who is that man?	THAT MAN WHO?
+Who is the president?	PRESIDENT WHO?
+Who is your friend?	YOUR FRIEND WHO?
+Who took my pen?	MY PEN WHO TAKE?
+Why are the lights off?	LIGHTS OFF WHY?
+Why are you angry.	YOU ANGRY WHY
+Why are you crying?	YOU CRY WHY?
+Why are you late?	YOU LATE WHY?
+Why can't you go?	YOU CAN'T GO WHY?
+Why did you do that?	THAT YOU DO WHY?
+Why is the store closed?	STORE CLOSED WHY?
+Why was the game cancelled?	GAME CANCEL WHY?
+Wild animals should be respected.	WILD ANIMAL SHOULD RESPECT.
+Wisdom comes from experience.	WISDOM COME-FROM EXPERIENCE.
+Would you mind opening the window?	WINDOW, CAN YOU OPEN?
+Yesterday was Wednesday.	YESTERDAY WEDNESDAY.
+Yesterday, I was tired.	YESTERDAY ME TIRED.
+Yesterday, I went to the store.	YESTERDAY ME GO STORE.
+Yoga improves flexibility and balance.	YOGA IMPROVE FLEXIBILITY BALANCE.
+You are a teacher.	YOU TEACHER.
+You are from Canada.	YOU FROM C-A-N-A-D-A.
+You are right.	YOU RIGHT.
+You are watching television.	YOU WATCH T-V.
+You are welcome.	YOU WELCOME.
+You can have either coffee or tea.	YOU CAN HAVE COFFEE OR TEA.
+You did a great job.	YOU DO GREAT JOB.
+You have a good idea.	YOU HAVE GOOD IDEA.
+You know the answer.	ANSWER YOU KNOW.
+You look tired.	YOU LOOK TIRED.
+You love to travel.	TRAVEL YOU LOVE.
+You must finish your homework.	YOUR HOMEWORK YOU MUST FINISH.
+You need good shoes for hiking.	HIKING, YOU NEED GOOD SHOE.
+You need rest.	YOU NEED REST.
+You need to follow the doctor's advice.	DOCTOR ADVICE, YOU NEED FOLLOW.
+You need to get plenty of rest.	REST A-LOT YOU NEED.
+You should get some rest.	YOU SHOULD REST.
+You should make a doctor's appointment.	DOCTOR APPOINTMENT YOU SHOULD MAKE.
+You should study more.	YOU SHOULD STUDY MORE.
+You work in a hospital.	YOU WORK HOSPITAL.
+Your bag is light.	YOUR BAG LIGHT.
+Your cat is lazy.	YOUR CAT LAZY.
+Your phone is ringing.	YOUR PHONE RING.
+Let's keep in touch.	US KEEP-IN-TOUCH.
+Keep in touch.	KEEP-IN-TOUCH.
+Please stay in contact.	KEEP-IN-TOUCH PLEASE.
+I'll message you later.	LATER ME MESSAGE YOU.
+Let's talk soon.	SOON US TALK.
+You must go	YOU MUST GO
+Go tomorrow	GO TOMORROW
+You go tomorrow	YOU GO TOMORROW

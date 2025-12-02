@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Language Recognition</title>
+  <style>
+    /* 🌌 Base Styles */
+    body {
+      margin: 0;
+      height: 100vh;
+      background: radial-gradient(circle at top, #121212, #050505);
+      color: #fff;
+      font-family: "Poppins", Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* 🌠 Glowing Orb Background Animation */
+    .orb {
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,255,136,0.3) 0%, transparent 70%);
+      filter: blur(80px);
+      animation: moveOrb 12s ease-in-out infinite alternate;
+      z-index: 0;
+    }
+
+    .orb:nth-child(1) {
+      top: 10%;
+      left: 15%;
+      animation-delay: 0s;
+    }
+    .orb:nth-child(2) {
+      bottom: 15%;
+      right: 10%;
+      background: radial-gradient(circle, rgba(0,224,255,0.3) 0%, transparent 70%);
+      animation-delay: 2s;
+    }
+
+    @keyframes moveOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(50px, -30px) scale(1.1); }
+      100% { transform: translate(-40px, 20px) scale(1); }
+    }
+
+    /* 💬 Title */
+    h1 {
+      font-size: 3em;
+      background: linear-gradient(90deg, #00ff88, #00e0ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 25px rgba(0, 255, 136, 0.4);
+      margin-bottom: 50px;
+      letter-spacing: 1.2px;
+      animation: fadeIn 1.5s ease forwards, float 5s ease-in-out infinite;
+      z-index: 2;
+    }
+
+    /* 🧭 Navigation Menu */
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      z-index: 2;
+    }
+
+    li {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      opacity: 0;
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    li:nth-child(1) { animation-delay: 0.5s; }
+    li:nth-child(2) { animation-delay: 0.8s; }
+    li:nth-child(3) { animation-delay: 1.1s; }
+
+    /* 🔗 Buttons */
+    a {
+      position: relative;
+      display: inline-block;
+      padding: 14px 45px;
+      font-size: 1.3em;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-decoration: none;
+      color: #00ff88;
+      border: 2px solid #00ff88;
+      border-radius: 12px;
+      transition: all 0.4s ease;
+      overflow: hidden;
+      z-index: 1;
+      backdrop-filter: blur(4px);
+    }
+
+    a::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, #00ff88, #00e0ff);
+      z-index: -1;
+      transition: all 0.4s ease;
+    }
+
+    a:hover::before {
+      left: 0;
+    }
+
+    a:hover {
+      color: #0a0a0a;
+      text-shadow: none;
+      box-shadow: 0 0 25px #00ff88, 0 0 45px #00e0ff;
+      transform: scale(1.05);
+    }
+
+    /* ✨ Floating Icons */
+    .icon {
+      font-size: 1.5em;
+      color: #00ff88;
+      transition: color 0.3s, transform 0.3s;
+    }
+    li:hover .icon {
+      color: #00e0ff;
+      transform: rotate(10deg) scale(1.2);
+    }
+
+    /* ⚡ Animations */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* 📱 Responsive */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.2em;
+      }
+      a {
+        font-size: 1.1em;
+        padding: 12px 30px;
+      }
+      .icon {
+        font-size: 1.3em;
+      }
+    }
+  </style>
+  <!-- Optional: Icon CDN -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Background orbs -->
+  <div class="orb"></div>
+  <div class="orb"></div>
+
+  <!-- Main Content -->
+  <h1>Welcome to the Sign Language Recognition System</h1>
+  <ul>
+    <li><i class="fas fa-hand-peace icon"></i><a href="/video_feed">Alphabet Detection</a></li>
+    <li><i class="fas fa-sign-language icon"></i><a href="/gesture">Gesture Detection</a></li>
+    <li><i class="fas fa-video icon"></i><a href="/textvideo">Text to Sign Video</a></li>
+  </ul>
+</body>
+</html>

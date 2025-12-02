@@ -1,0 +1,1 @@
+{"max_encoder_len": 11, "max_decoder_len": 10, "num_encoder_tokens": 1279, "num_decoder_tokens": 1517, "latent_dim": 256}
